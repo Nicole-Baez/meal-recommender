@@ -1,0 +1,3 @@
+vit@latest usually refers to installing or creating a project using the latest version of Vite, a super-fast frontend build tool
+vite = the package name for Vite (the tool).
+@latest = tells the package manager (like npm or yarn) to use the most recent stable version available on npm.
